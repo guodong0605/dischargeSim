@@ -1,0 +1,11 @@
+{
+  "task": "ip",
+  "params": {
+    "target_A": 1500000,
+    "rise_s": 0.3,
+    "flat_s": 0.1,
+    "fall_s": 0.5,
+    "L_H": 1.5e-06,
+    "R_ohm": 1e-06
+  }
+}

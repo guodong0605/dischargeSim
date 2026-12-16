@@ -1,0 +1,136 @@
+/* 固定边界编辑。预览区单独固定，参数列表和逐点表格各自滚动。 */
+.designer .shape-tabs {
+  display: flex;
+  gap: 18px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 14px;
+}
+.designer .shape-tabs button {
+  padding: 7px 3px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  font-size: 15px;
+  color: var(--muted);
+}
+.designer .shape-tabs button[aria-pressed='true'] {
+  color: var(--blue);
+  border-bottom-color: currentColor;
+}
+.designer .tools {
+  margin-bottom: 8px;
+}
+.designer .tools button {
+  padding: 6px 10px;
+}
+.designer .tools .link {
+  margin-left: auto;
+}
+.designer .shape-row {
+  display: grid;
+  grid-template-columns: 110px 1fr 84px;
+  align-items: center;
+  gap: 12px;
+  min-height: 45px;
+  font-size: 14px;
+}
+#shapeInputs {
+  margin: 10px 0 12px;
+  border-block: 1px solid var(--line);
+  padding: 8px 0;
+}
+.designer .shape-row input {
+  width: 100%;
+  min-width: 0;
+}
+.designer .shape-row [type='range'] {
+  padding: 0;
+  accent-color: var(--blue);
+  cursor: pointer;
+}
+.designer .shape-row [type='number'] {
+  font-size: 14px;
+  padding: 6px;
+}
+.designer .shape-choice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  padding: 6px 0;
+  cursor: pointer;
+}
+.designer .shape-choice input {
+  margin: 0;
+  height: 16px;
+  width: 16px;
+  accent-color: var(--blue);
+}
+.designer .bulk-preview,
+.designer .bulk-preview [data-point] {
+  cursor: default;
+}
+.designer #solveShape:disabled {
+  cursor: not-allowed;
+}
+.designer .point-table {
+  overflow-x: auto;
+}
+.designer .point-table table {
+  width: 100%;
+}
+.designer #shapeMessage {
+  font-size: 13px;
+}
+.designer .point-tools {
+  padding-top: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px 14px;
+  flex-wrap: wrap;
+}
+.point-tools label:not([hidden]) {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+}
+.point-tools input[type='checkbox'] {
+  margin: 0;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--blue);
+}
+.designer #shapeHint {
+  min-height: 46px;
+}
+@media (max-width: 865px) {
+  .designer .design-body {
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: 40% minmax(0, 1fr);
+    height: 69dvh;
+  }
+  .designer .design-body svg {
+    height: 100%;
+  }
+  .designer .design-list {
+    padding: 6px 12px;
+  }
+  .designer .shape-row {
+    grid-template-columns: 102px 1fr 72px;
+    gap: 6px;
+    font-size: 13px;
+  }
+  .designer .tools .link {
+    margin-left: 0;
+  }
+  .designer .actions {
+    padding: 10px 12px;
+    flex-wrap: nowrap;
+  }
+  .designer #shapeMessage {
+    font-size: 11px;
+    flex: 1;
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "power": {
+    "loop": "fixed",
+    "feedback": {
+      "ip": true,
+      "axis": true,
+      "align": true,
+      "offset_m": 0.0,
+      "compare": false
+    },
+    "model": "average",
+    "voltage": "table",
+    "tau_s": 0.005,
+    "limits_V": {}
+  },
+  "mesh": {
+    "factor": 1,
+    "probe_n": 5,
+    "segment_m": 0.1,
+    "nx": 128,
+    "nz": 128,
+    "probe": "MP018T",
+    "coil": "PF1"
+  },
+  "field": {
+    "component": "Bz",
+    "compare": false,
+    "source": "database",
+    "average_s": 0.005,
+    "shot": 23951,
+    "time_s": -0.85
+  },
+  "shot": {
+    "source": "archive",
+    "shot": 23951,
+    "sensor": "MP018T",
+    "time_s": -0.65,
+    "order": 24,
+    "plasma_drive": false,
+    "start_s": -1.2,
+    "end_s": 1.2,
+    "sample_Hz": 1000
+  },
+  "null": {
+    "center": [
+      0.75,
+      0
+    ],
+    "width_m": 0.5,
+    "height_m": 0.5,
+    "range_G": [-100, 100],
+    "bp_range_G": [0, 100],
+    "component": "Bz",
+    "symmetric": true,
+    "pairs": [
+      [
+        "PF1",
+        "PF2"
+      ],
+      [
+        "PF3",
+        "PF4"
+      ],
+      [
+        "PF5",
+        "PF6"
+      ],
+      [
+        "PF7",
+        "PF8"
+      ],
+      [
+        "PF9",
+        "PF10"
+      ]
+    ],
+    "enabled": [
+      "CS",
+      "PF1",
+      "PF2",
+      "PF5",
+      "PF6"
+    ],
+    "fixed_A": {
+      "CS": 30000
+    },
+    "min_A": 1000,
+    "max_A": 8000
+  },
+  "fixed": {
+    "groups": [
+      [
+        "PF1",
+        "PF2"
+      ],
+      [
+        "PF3",
+        "PF4"
+      ],
+      [
+        "PF5",
+        "PF6"
+      ],
+      [
+        "PF7",
+        "PF8"
+      ],
+      [
+        "PF9",
+        "PF10"
+      ]
+    ],
+    "penalty": 0.002,
+    "steps": 160,
+    "trace": false,
+    "independent": false
+  },
+  "free": {
+    "steps": 160,
+    "factor": 1,
+    "compare_target": false,
+    "trace": false
+  },
+  "ip": {
+    "target_A": 1500000,
+    "rise_s": 0.3,
+    "flat_s": 0.1,
+    "fall_s": 0.5,
+    "L_H": 0.0000015,
+    "R_ohm": 0.000001,
+    "timeline": {
+      "start_s": -0.2,
+      "startup": "ecrh",
+      "seed_A": 40000,
+      "seed_radius_m": 0.20,
+      "hold_s": 0.015,
+      "ec_reference": "fit",
+      "ec_frequency_GHz": 28,
+      "ec_BtR_Tm": 0.576,
+      "limiter_s": 0.2,
+      "limiter_fraction": 0.5,
+      "limiter_null": 0.35,
+      "flat_null": 0,
+      "limiter_scale": 1,
+      "divertor_scale": 0.9,
+      "traceCoil": "PF5"
+    }
+  },
+  "inverse": {
+    "source": "database",
+    "shot": 23837,
+    "time_s": 0.448,
+    "order": 64,
+    "plasma_drive": false,
+    "compensate": true,
+    "min_ip_A": 20000,
+    "ec_check": false,
+    "startup_fit": false,
+    "startup_prior_kA": 8,
+    "startup_background": "weight",
+    "sigma_T": 0.003,
+    "sigma_Wb": 0.01,
+    "smoothing": 250,
+    "robust_scale": 4,
+    "ridge": 1,
+    "search_m": 0.65,
+    "steps": 120,
+    "probe_n": 3
+  }
+}

@@ -1,0 +1,317 @@
+/* 电源面板。三幅时序图共用游标，右侧在全通道表与单时刻截面间切换。 */
+@media (min-width: 1101px) {
+  main[data-module='power'] {
+    grid-template-columns: clamp(270px, 21vw, 335px) minmax(385px, 1fr) clamp(385px, 31vw, 530px);
+  }
+}
+@media (max-width: 1100px) {
+  [data-module='power'] article {
+    display: block;
+  }
+}
+@media (max-width: 1320px) {
+  nav {
+    gap: 0.75vw;
+  }
+  nav button {
+    font-size: 14px;
+    gap: 5px;
+  }
+}
+#checkPower,
+#psSolve {
+  color: var(--blue);
+  border-color: #a4bfea;
+  background: #f3f7ff;
+}
+[data-module='power'] .row select {
+  width: 65%;
+  padding: 4px;
+  font-size: 13px;
+}
+.ps-offline {
+  padding: 15px 0;
+}
+.ps-source,
+.ps-time,
+.ps-verdict,
+.ps-shift,
+.ps-heading,
+.ps-jump {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 13px;
+}
+.ps-source a {
+  color: var(--blue);
+  text-decoration: none;
+}
+.ps-source a:hover {
+  text-decoration: underline;
+}
+.ps-limits {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 12px;
+  margin-top: 12px;
+}
+.ps-limits .row input {
+  width: 60%;
+}
+.power-wait {
+  display: grid;
+  justify-items: center;
+  gap: 15px;
+  font-size: 15px;
+  margin: 32px auto;
+  color: var(--ink);
+}
+.ps-title h2 {
+  margin-bottom: 4px;
+}
+.ps-title small,
+.ps-heading small {
+  color: var(--muted);
+  font-size: 13px;
+}
+#psCsv,
+#psSolve {
+  padding: 6px 10px;
+  font-size: 13px;
+}
+.ps-time {
+  margin: 5px 0 0;
+  padding: 9px 19px;
+  color: #38526f;
+  background: #f5f8fd;
+  border-block: 1px solid var(--line);
+}
+#psTime {
+  width: 91px;
+  font: 14px var(--mono);
+  padding: 5px;
+  text-align: right;
+}
+#psIp {
+  font-variant-numeric: tabular-nums;
+}
+.ps-times {
+  display: flex;
+  gap: 5px;
+}
+.ps-times button {
+  padding: 5px;
+  color: #335781;
+  font-size: 12px;
+}
+#powerBar {
+  width: 260px;
+  accent-color: var(--blue);
+}
+#psPlots {
+  flex: 1;
+  display: grid;
+  grid-template-rows: repeat(3, minmax(169px, 1fr));
+}
+#psPlots .trace {
+  padding: 8px 17px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+#psPlots .canvas {
+  flex: 1;
+  height: auto;
+  min-height: 126px;
+}
+#psSummary,
+#psReturn {
+  padding: 17px 19px;
+}
+.ps-verdict,
+.ps-shift {
+  margin: 12px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.ps-verdict b,
+.ps-shift b {
+  color: var(--ink);
+  font-size: 15px;
+  margin-left: 5px;
+}
+.ps-table {
+  width: 100%;
+  font: 14px var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.ps-table th,
+.ps-table td {
+  text-align: right;
+  padding: 7px 9px;
+  border-bottom: 1px solid #e3eaf3;
+}
+.ps-table th {
+  font: 500 13px system-ui;
+  color: #415c7a;
+  background: #f5f8fc;
+  white-space: nowrap;
+}
+.ps-table tr > :first-child {
+  text-align: left;
+}
+.ps-table tbody tr {
+  cursor: pointer;
+}
+.ps-table tbody tr:hover {
+  background: #f3f7fd;
+}
+.ps-table tbody tr.ps-active {
+  background: #e8f0ff;
+  box-shadow: inset 3px 0 var(--blue);
+}
+.ps-table button {
+  color: #2a425e;
+  border: 0;
+  background: none;
+  font-size: 14px;
+  padding: 0;
+}
+.ps-table .ps-active button {
+  color: var(--blue);
+  font-weight: 700;
+}
+.ps-warn,
+.ps-verdict b.ps-warn {
+  color: #b0540b;
+}
+#psDetail {
+  padding: 13px 0 0;
+}
+#psDetail h3 {
+  margin-bottom: 6px;
+}
+#psDetail p,
+#psFrame p {
+  line-height: 1.6;
+  font-size: 13px;
+}
+.ps-jump {
+  margin: 10px 0;
+}
+.ps-jump button {
+  font-size: 12px;
+  color: var(--muted);
+  padding: 5px;
+  flex: 1;
+  white-space: nowrap;
+}
+.ps-jump b {
+  display: block;
+  color: var(--blue);
+  margin-top: 3px;
+  font: 13px var(--mono);
+}
+#psBack {
+  padding: 0;
+  margin-bottom: 12px;
+}
+#psFrame > svg {
+  display: block;
+  width: 100%;
+  height: clamp(350px, calc(100dvh - 420px), 735px);
+}
+#psFrame .legend {
+  justify-content: center;
+  margin: 10px 0;
+}
+@media (max-width: 1210px) {
+  #psSummary,
+  #psReturn {
+    padding: 14px 12px;
+  }
+  .ps-time {
+    padding: 8px;
+  }
+  .ps-table td {
+    padding-block: 6px;
+  }
+}
+@media (max-height: 840px) {
+  .ps-table td {
+    padding-block: 5px;
+  }
+  #psPlots .trace {
+    padding-block: 5px;
+  }
+  #center .ps-title {
+    padding-top: 10px;
+  }
+  .ps-time {
+    padding-block: 5px;
+  }
+  #psDetail {
+    padding-top: 8px;
+  }
+  #psSummary,
+  #psReturn {
+    padding-top: 12px;
+  }
+  .ps-verdict,
+  .ps-shift {
+    margin-block: 7px;
+  }
+}
+.ps-title h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+#psSample {
+  font-size: 12px;
+  letter-spacing: 0;
+  color: #405c7a;
+  font-weight: 500;
+}
+.ps-tabs {
+  display: flex;
+  border-bottom: 1px solid var(--line);
+  padding: 0 15px;
+  gap: 15px;
+}
+.ps-tabs button {
+  border: none;
+  border-radius: 0;
+  font-size: 13px;
+  color: var(--muted);
+  padding: 6px 4px;
+}
+.ps-tabs button[aria-pressed='true'] {
+  color: var(--blue);
+  box-shadow: inset 0 -2px var(--blue);
+}
+.loop-summary {
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+}
+.loop-summary p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.loop-summary table {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+[data-module='power'] #controls h4 {
+  font-size: 13px;
+  margin: 10px 0;
+}
+[data-module='power'] .ps-tabs + #psPlots {
+  grid-template-rows: repeat(3, minmax(164px, 1fr));
+}

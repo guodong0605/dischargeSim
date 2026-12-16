@@ -1,0 +1,326 @@
+/* 折叠只改变可见区域，其内的参数继续参与计算。 */
+.setting-group {
+  border-top: 1px solid var(--line);
+  margin: 0;
+  min-width: 0;
+}
+.setting-group > summary,
+#absoluteProfiles > summary {
+  cursor: pointer;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 620;
+  list-style: none;
+  padding: 12px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.setting-group > summary:after,
+#absoluteProfiles > summary:after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-right: 1.6px solid #47668a;
+  border-bottom: 1.6px solid #47668a;
+  transform: rotate(45deg);
+  margin: 0 4px 3px;
+}
+.setting-group[open] > summary:after,
+#absoluteProfiles[open] > summary:after {
+  transform: rotate(225deg);
+  margin: 4px 4px 0 0;
+}
+.setting-group > summary:hover,
+#absoluteProfiles > summary:hover {
+  color: var(--blue);
+}
+.setting-group > div {
+  padding: 0 0 12px;
+}
+.setting-group .coil-head {
+  margin: 0 0 4px;
+}
+.setting-group[data-fold='greens'] > summary {
+  color: #0a549e;
+}
+.green-selection,
+#greenList label {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  gap: 6px;
+}
+.green-selection {
+  justify-content: space-between;
+  color: var(--muted);
+  padding: 8px 0 2px;
+}
+#greenList label {
+  cursor: pointer;
+  min-height: 28px;
+}
+#greenList input {
+  accent-color: var(--blue);
+  margin: 0 4px 0 0;
+  width: 15px;
+  height: 15px;
+}
+#generateGreens {
+  width: 100%;
+  margin: 10px 0 7px;
+  color: #104fa2;
+  background: #edf4ff;
+  border: 1px solid #b7d2fc;
+}
+#greenStatus,
+#fluxStatus {
+  overflow-wrap: anywhere;
+}
+#greenStatus table,
+#greenStatus code {
+  font-size: 12px;
+}
+#greenStatus progress,
+#fluxStatus progress {
+  width: 100%;
+  height: 12px;
+  accent-color: var(--blue);
+}
+#greenStatus p,
+#fluxStatus p {
+  margin: 6px 0;
+}
+#wallHint {
+  margin: 4px 0;
+}
+.setting-group label:has(input:disabled) {
+  color: var(--muted);
+}
+#profilePanel {
+  border-bottom: 1px solid var(--line);
+  padding: 0 0 10px;
+  min-width: 0;
+}
+#profilePanel .trace {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+#profilePanel p {
+  margin: 4px 20px;
+  font-size: 13px;
+  line-height: 1.65;
+}
+#profilePanel summary {
+  padding: 6px 20px;
+  color: #165ab1;
+  font-size: 13px;
+}
+
+/* 预览时不改变控件在右栏的高度和顺序，鼠标可连续拖动。 */
+#right.preview-profile > :not(#profilePanel) {
+  opacity: 0.45;
+  pointer-events: none;
+}
+#right.preview-profile #profilePanel {
+  background: #f8fbff;
+}
+#right p {
+  overflow-wrap: anywhere;
+}
+#profilePanel {
+  container-type: inline-size;
+}
+.profile-bar,
+.profile-actions,
+.profile-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 0 18px;
+  font-size: 13px;
+}
+.profile-bar {
+  padding-top: 12px;
+}
+.profile-bar > div {
+  display: flex;
+  gap: 0;
+}
+.profile-bar button {
+  border-radius: 0 6px 6px 0;
+  font-size: 13px;
+  padding: 5px 10px;
+}
+.profile-bar button:first-child {
+  border-radius: 6px 0 0 6px;
+}
+.profile-bar button[aria-pressed='true'] {
+  color: #144eac;
+  background: #ebf3ff;
+  border-color: #aecafa;
+}
+.profile-bar button + button {
+  margin-left: -1px;
+}
+.profile-state {
+  font-size: 12px;
+}
+#profilePanel .trace {
+  padding-top: 5px;
+}
+#profilePanel .trace h3 {
+  font-size: 14px;
+}
+.profile-summary {
+  font-size: 12px;
+  color: #465d76;
+}
+.profile-summary b {
+  font-weight: 600;
+  color: #123d71;
+}
+.profile-tuning {
+  margin: 4px 18px;
+}
+[data-profile] {
+  display: grid;
+  grid-template-columns: 118px 1fr 72px;
+  align-items: center;
+  gap: 10px;
+  min-height: 34px;
+  font-size: 13px;
+}
+[data-profile='betap'] {
+  border-top: 1px solid #dbe4f2;
+  margin-top: 4px;
+  padding-top: 5px;
+  font-weight: 600;
+  color: #134fa2;
+}
+[data-profile] input {
+  min-width: 0;
+  width: 100%;
+  padding: 3px 6px;
+}
+[data-profile] input[type='range'] {
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  accent-color: #2464b5;
+}
+[data-profile] input[type='number'] {
+  font:
+    13px Consolas,
+    monospace;
+  text-align: right;
+  height: 28px;
+}
+[data-profile] input:invalid {
+  border-color: #ae3b20;
+}
+[data-profile] input:disabled {
+  opacity: 0.6;
+}
+[data-profile] input[type='number']::-webkit-inner-spin-button {
+  appearance: none;
+}
+#profilePanel .slider-hint {
+  min-height: 3.3em;
+  color: #455e7b;
+  font-size: 12px;
+}
+.profile-actions {
+  justify-content: flex-end;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+.profile-actions label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-right: auto;
+}
+.profile-actions input {
+  width: 14px;
+  height: 14px;
+  padding: 0;
+  margin: 0;
+  accent-color: var(--blue);
+}
+#solveProfile {
+  color: #1452a6;
+  border-color: #aac8ed;
+  background: #eff6ff;
+  padding: 5px 10px;
+}
+.profile-help summary {
+  cursor: pointer;
+}
+.radius-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  margin: 8px 18px 0;
+  padding: 6px 0;
+  background: #f1f6fc;
+}
+.radius-summary div {
+  text-align: center;
+  display: grid;
+  gap: 1px;
+}
+.radius-summary span {
+  font-size: 12px;
+  color: #476284;
+}
+.radius-summary b {
+  font:
+    600 14px Consolas,
+    monospace;
+}
+.radius-summary small {
+  font-size: 12px;
+  color: #174c98;
+}
+#profilePanel .profile-offsets p {
+  color: #36577d;
+  font-size: 12px;
+}
+@container (max-width:420px) {
+  [data-profile] {
+    grid-template-columns: 94px 1fr 60px;
+    gap: 7px;
+    font-size: 12px;
+  }
+  .profile-bar,
+  .profile-actions,
+  .profile-summary {
+    padding-left: 10px;
+    padding-right: 10px;
+    gap: 5px;
+    font-size: 12px;
+  }
+  .profile-actions .link {
+    padding: 4px 2px;
+  }
+  .radius-summary,
+  .profile-tuning {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+  .profile-summary {
+    font-size: 11px;
+  }
+  .radius-summary small {
+    font-size: 11px;
+  }
+  #profilePanel p {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+}

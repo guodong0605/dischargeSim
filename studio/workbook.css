@@ -1,0 +1,50 @@
+/* 三组诊断共用一份 Excel，工具不随表格筛选而改变。 */
+.workbook-tools {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  margin-top: 16px;
+}
+.workbook-tools button {
+  padding: 7px 4px;
+  color: #174d9e;
+  font-size: 13px;
+}
+.workbook-tools .export-table {
+  grid-column: 1 / -1;
+  font-weight: 500;
+}
+.workbook-tools #exportExcel {
+  background: #125ceb;
+  color: white;
+  border-color: #125ceb;
+}
+.workbook-tools #exportExcel:hover {
+  background: #104dc5;
+}
+.edit-note.workbook-error {
+  color: #ae331f;
+}
+.edit-note {
+  overflow-wrap: anywhere;
+}
+.info-table .before-value {
+  display: block;
+  font:
+    12px/1.4 var(--mono),
+    'Microsoft YaHei';
+  margin-top: 4px;
+  color: #415c79;
+}
+@media (max-width: 950px) {
+  .workbook-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 0;
+  }
+  .workbook-tools button {
+    width: auto;
+    padding: 6px 9px;
+  }
+}

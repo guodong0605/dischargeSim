@@ -1,0 +1,167 @@
+/* 坐标轴与图例共用同一个 SVG。画布高度由外部布局决定，宽度随面板变化。 */
+.trace .canvas {
+  height: clamp(188px, 22vh, 250px);
+  min-width: 0;
+}
+.trace .canvas .chart {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+/* 反演页三张诊断图和迭代曲线共用标题布局，右侧全屏按钮不挤偏标题。 */
+.trace.centered-title .pair {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 0;
+}
+.trace.centered-title .pair h3 {
+  grid-column: 2;
+  text-align: center;
+}
+.trace.centered-title .expand {
+  justify-self: end;
+}
+#inverseSummary {
+  padding: 9px 18px;
+  container-type: inline-size;
+}
+#inverseSummary .top {
+  padding: 0;
+}
+#inverseSummary .metrics {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px 9px;
+  margin: 6px 0 0;
+}
+#inverseSummary .metrics b {
+  white-space: nowrap;
+  font-size: clamp(16px, 3.6cqw, 22px);
+}
+@container (max-width: 385px) {
+  #inverseSummary .metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+[data-module='inverse'] #right .trace {
+  padding: 4px 14px;
+}
+[data-module='inverse'] #right {
+  display: flex;
+  flex-direction: column;
+}
+@media (min-width: 1101px) {
+  #inversePlots {
+    display: contents;
+  }
+  [data-module='inverse'] #convergenceChart {
+    display: contents;
+  }
+  [data-module='inverse'] #right .trace {
+    flex: 1 0 150px;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  [data-module='inverse'] #right .canvas {
+    flex: 1;
+    min-height: 0;
+    height: auto;
+  }
+}
+[data-module='inverse'] .empty-history {
+  padding: 10px 18px;
+}
+dialog.inverse-detail {
+  width: min(760px, 96vw);
+  padding: 16px;
+}
+.inverse-detail form {
+  text-align: right;
+  margin-bottom: 6px;
+}
+@media (max-width: 680px) {
+  #inversePlots .canvas {
+    height: 210px;
+  }
+}
+[data-module='field'] #plots:has(.frame-source) {
+  grid-template-rows: auto minmax(278px, 1.2fr) repeat(3, minmax(220px, 1fr));
+}
+.trace .chart .drawing,
+.trace .chart .cursor {
+  pointer-events: none;
+}
+.trace .canvas:has([data-line='7']) {
+  min-height: 218px;
+}
+dialog.trace[open] {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+dialog.trace .canvas {
+  flex: 1;
+  min-height: 210px;
+}
+.trace .chart .trace-key {
+  margin: 0;
+  justify-content: flex-end;
+  gap: 1px 9px;
+  cursor: default;
+}
+.trace .trace-key:has([data-line='5']) {
+  justify-content: center;
+}
+.trace .trace-key button {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  color: #000;
+  font:
+    13px/1.2 'Times New Roman',
+    SimSun,
+    serif;
+  padding: 2px 1px;
+  border-radius: 2px;
+}
+.trace .trace-key button:hover,
+.trace .trace-key button:focus-visible {
+  background: #e8f1ff;
+  outline: 1px solid #b7cee9;
+  outline-offset: -1px;
+}
+.trace .trace-key button::before {
+  background: var(--sample);
+  width: 20px;
+  height: 2px;
+  margin: 0 4px 0 0;
+}
+.trace .trace-key button[aria-pressed='false'] {
+  opacity: 0.55;
+}
+.trace .readout {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.trace .readout > b {
+  display: block;
+  column-span: all;
+}
+.trace .readout div {
+  break-inside: avoid;
+}
+@media (max-width: 540px) {
+  .trace {
+    padding-inline: 10px;
+  }
+  .trace .chart .trace-key {
+    gap: 2px 6px;
+  }
+  .trace .trace-key button::before {
+    width: 16px;
+  }
+  .trace .readout {
+    padding: 4px 6px;
+    font-size: 11px;
+  }
+}

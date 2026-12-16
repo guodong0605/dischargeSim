@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>EXL-50U电磁场计算</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/workbook.css" />
+    <link rel="stylesheet" href="/shape.css" />
+    <link rel="stylesheet" href="/chart.css" />
+    <link rel="stylesheet" href="/physics.css" />
+    <link rel="stylesheet" href="/power.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <header>
+      <svg
+        viewBox="0 0 52 34"
+        width="46"
+        height="32"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.6"
+        aria-hidden="true"
+      >
+        <g transform="rotate(-18 26 17)">
+          <ellipse cx="26" cy="17" rx="24" ry="12" />
+          <ellipse cx="26" cy="17" rx="16" ry="12" />
+          <ellipse cx="26" cy="17" rx="8" ry="12" />
+        </g>
+      </svg>
+      <b>EXL-50U电磁场计算</b>
+      <span id="status" role="status">准备中</span>
+      <button id="settings">数据配置</button>
+      <button id="download" disabled>导出结果 ↓</button>
+    </header>
+    <nav aria-label="计算模块"></nav>
+    <div id="infoTabs" hidden>
+      <button data-info="geometry">几何参数</button>
+      <button data-info="diagnostics">诊断参数</button>
+      <button data-info="shots">电磁诊断标定炮</button>
+    </div>
+    <section id="information" hidden></section>
+    <main>
+      <aside>
+        <div class="top">
+          <h2>计算参数</h2>
+          <button class="link" id="reset">重置</button>
+        </div>
+        <section id="stageDraft" hidden></section>
+        <form id="controls"></form>
+        <div class="actions">
+          <button type="submit" form="controls" id="run" class="primary">运行计算</button>
+        </div>
+      </aside>
+      <section id="center"></section>
+      <article id="right"></article>
+    </main>
+    <dialog id="dialog">
+      <div class="top">
+        <h2>数据配置</h2>
+        <button id="close">关闭</button>
+      </div>
+      <div class="actions">
+        <select id="kind">
+          <option value="machine">装置几何</option>
+          <option value="case">工况与目标边界</option>
+          <option value="params">当前模块参数</option>
+          <option value="request">完整 API 请求</option>
+        </select>
+        <button id="import">读取 JSON</button><input type="file" id="file" accept=".json" hidden />
+        <button id="save">另存 JSON</button>
+      </div>
+      <textarea id="editor" aria-label="JSON 配置" spellcheck="false"></textarea>
+      <p id="message">修改仅影响当前页面。导出完整请求可由 CLI 或 HTTP 接口复算。</p>
+      <div class="actions">
+        <button id="restore">还原默认装置与工况</button><button id="apply" class="primary">应用配置</button>
+      </div>
+    </dialog>
+    <script type="module">
+      // 旧进程仍能读取新版静态文件，但没有交互设计接口。兼容并行运行的本机新版服务。
+      const setup = await fetch('/api/v1/setup').then((r) => r.json())
+      if (!setup.fieldSources?.includes('magfield') && ['8765', '8766', '8767'].includes(location.port)) {
+        location.replace('http://127.0.0.1:8768/' + location.hash)
+      } else {
+        const { start } = await import('./app.js')
+        start(setup)
+      }
+    </script>
+  </body>
+</html>
