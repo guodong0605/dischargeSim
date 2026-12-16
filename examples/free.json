@@ -1,0 +1,7 @@
+{
+  "task": "free",
+  "params": {
+    "steps": 160,
+    "factor": 1
+  }
+}

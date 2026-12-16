@@ -1,0 +1,8 @@
+{
+  "task": "field",
+  "params": {
+    "factor": 1,
+    "probe_n": 5,
+    "sensor": "MP018T"
+  }
+}

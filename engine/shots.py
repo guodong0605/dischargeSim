@@ -304,6 +304,8 @@ def replay(k, model, t, Ic, phi=None):
 
 def load_signals(d, k, q, inverse=False, downloads=None):
     """模型与数据只按通道名称对应。单时刻反演仍需从通电前积分至所选时刻。"""
+    from .greens import complete_proxy
+
     source, _shot = q["source"], int(q.get("shot", 0))
     order = int(q["order"])
     model = q.get("proxy") or read(f"proxy{order}")
@@ -365,6 +367,7 @@ def load_signals(d, k, q, inverse=False, downloads=None):
             raise ValueError("磁链应按时间 × 代理模型的原始涡流单元排列，单位 Wb，且各点均有效")
     data["drive"] = "coil+plasma" if phi is not None else "coil"
     report(q.get("_progress"), "正在从通电前递推壁电流")
+    model = complete_proxy(d, model)
     wall, direct, signal = replay(k, model, t[:stop], data["Ic"][:stop], phi)
     # 状态递推保持标定模型不变，改变剖分后重算电流到测点的几何投影。
     cells, dl, transfer = wall_mesh(d, model, q.get("segment_m", q.get("wall_length_m", 0.1)))

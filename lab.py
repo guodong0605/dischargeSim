@@ -51,7 +51,7 @@ for figure in (ROOT / "studio/guide-images").glob("*"):
             name,
             "image/png" if figure.suffix == ".png" else "image/jpeg",
         )
-# 本地补充的附图、讲义和示例不随源码发布。只开放白名单中的实际文件。
+# 只开放白名单中实际存在的示例、附图和讲义。
 STATIC = {
     url: item for url, item in STATIC.items() if (ROOT / "studio" / item[0]).is_file()
 }
@@ -72,7 +72,8 @@ XLSX = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
 
 class Handler(BaseHTTPRequestHandler):
     def reply(self, payload, code=200, mime="application/json"):
-        if mime == "application/json":
+        # XPT 示例从磁盘读出时已经是 JSON 字节，只有计算接口返回的对象需要序列化。
+        if mime == "application/json" and not isinstance(payload, bytes):
             payload = json.dumps(payload, ensure_ascii=False, allow_nan=False).encode()
         self.send_response(code)
         self.send_header(
@@ -204,7 +205,7 @@ def main():
     parser.add_argument("-o", "--output")
     args = parser.parse_args()
     if args.mode in ("serve", "setup"):
-        # 先列出所缺输入，避免首次访问浏览器时因缺少私有配置而白屏。
+        # 检查发布包中的输入文件，避免首次访问时因下载不完整而白屏。
         inputs = [
             "config/machine.json",
             "config/case.json",
@@ -220,7 +221,7 @@ def main():
         if missing:
             parser.exit(
                 1,
-                "请按 README.md 在本地补齐下列配置文件\n  "
+                "请从仓库恢复下列配置文件\n  "
                 + "\n  ".join(missing)
                 + "\n",
             )

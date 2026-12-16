@@ -1,13 +1,29 @@
-# 装置配置、标定参数、诊断数据、格林矩阵、涡流代理与电源模型
+# 仅发布可移植输入，设备连接信息、实测缓存及格林函数文件留在本机
 /config/*
 !/config/defaults.json
-/data/
+!/config/machine.json
+!/config/case.json
+!/config/calibration_shots.json
+!/config/diagnostics.json
+!/config/result_channels.json
+!/config/channels.json
+!/config/divertor.json
+!/config/ecrh.json
+!/config/local.example.json
+!/config/proxy24.json
+!/config/proxy64.json
+!/config/proxy100.json
+/data/*
+!/data/power/
+/data/power/*
+!/data/power/exl50u.json
+!/data/power/rzip.json
 /tmp/
 /output/
 /results/
 /examples/*
-!/examples/ip.json
-!/examples/ip-ec.json
+!/examples/*.json
+/examples/*green*.json
 /verification/*
 !/verification/power_native/
 /verification/power_native/*

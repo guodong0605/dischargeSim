@@ -1,0 +1,38 @@
+{
+  "task": "ip",
+  "mesh": {
+    "nx": 128,
+    "nz": 128
+  },
+  "params": {
+    "staged": true,
+    "evolution": true,
+    "target_A": 500000,
+    "rise_s": 0.3,
+    "flat_s": 0.5,
+    "fall_s": 0.295,
+    "frame_dt_s": 0.05,
+    "min_ip_A": 20000,
+    "warm_start": true,
+    "wall_drive": "combined",
+    "eddy_trim": true,
+    "trim_limit_A": 2000,
+    "trim_smooth_ms": 4,
+    "timeline": {
+      "start_s": -0.5,
+      "premag": "ramp",
+      "startup": "ecrh",
+      "ec_reference": "fit",
+      "seed_A": 40000,
+      "hold_s": 0.015,
+      "transition": "shaped",
+      "limiter_s": 0.12,
+      "limiter_fraction": 0.5,
+      "limiter_null": 0.35,
+      "limiter_scale": 1,
+      "flat_null": 0,
+      "divertor_scale": 0.9,
+      "traceCoil": "PF5"
+    }
+  }
+}

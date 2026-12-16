@@ -1,0 +1,32 @@
+{
+  "archive": "data/archive",
+  "measurement_cache": "target/measurements",
+  "efit_root": "",
+  "mdsplus": "",
+  "server": "",
+  "shots": {
+    "23689": {
+      "plasma": true,
+      "exclude_s": [],
+      "window_s": [
+        -1.5,
+        0.354
+      ]
+    },
+    "23951": {
+      "plasma": false,
+      "exclude_s": [
+        [
+          -0.77,
+          -0.1
+        ]
+      ],
+      "window_s": [
+        -1,
+        1.2
+      ]
+    }
+  },
+  "raw_net": "eddy01",
+  "voltage_limit": 7.2
+}

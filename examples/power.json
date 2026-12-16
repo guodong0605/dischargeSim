@@ -1,0 +1,48 @@
+{
+  "task": "power",
+  "params": {
+    "model": "average",
+    "voltage": "table",
+    "tau_s": 0.005
+  },
+  "ip_request": {
+    "task": "ip",
+    "mesh": {
+      "nx": 128,
+      "nz": 128,
+      "factor": 1
+    },
+    "params": {
+      "staged": true,
+      "target_A": 500000,
+      "rise_s": 0.4,
+      "flat_s": 0.1,
+      "fall_s": 0.5,
+      "L_H": 1.5e-06,
+      "R_ohm": 1e-06,
+      "cs_mode": "flux",
+      "cs_reset_s": 0.4,
+      "wall_preview": true,
+      "wall_drive": "combined",
+      "eddy_trim": true,
+      "trim_limit_A": 2000,
+      "frame_dt_s": 0.05,
+      "min_ip_A": 20000,
+      "warm_start": true,
+      "evolution": false,
+      "timeline": {
+        "start_s": -0.5,
+        "premag": "ramp",
+        "startup": "ecrh",
+        "seed_A": 40000,
+        "hold_s": 0.015,
+        "ec_reference": "resonance",
+        "ec_frequency_GHz": 28,
+        "ec_BtR_Tm": 0.576,
+        "transition": "shaped",
+        "ramp_down": "reverse",
+        "traceCoil": "CS"
+      }
+    }
+  }
+}

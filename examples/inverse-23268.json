@@ -1,0 +1,12 @@
+{
+  "task": "inverse",
+  "mesh": {"nx": 128, "nz": 128, "factor": 1, "probe_n": 5, "segment_m": 0.1},
+  "params": {
+    "shot": 23268,
+    "time_s": 0.38,
+    "source": "database",
+    "compensate": true,
+    "plasma_drive": false,
+    "order": 64
+  }
+}

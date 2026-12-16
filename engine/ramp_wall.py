@@ -81,6 +81,8 @@ class RampWall:
         self.grid, self.area = mesh(case)
         self.k = k
         self.coil_names = m["coilNames"]
+        if "fromCoil" not in m:
+            m = greens.complete_proxy(d, m)
         self.from_coil = np.asarray(m["fromCoil"])
         self.from_flux = np.asarray(m["fromFlux"])
         self.to_wall = np.asarray(m["toWall"])

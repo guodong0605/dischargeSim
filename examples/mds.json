@@ -1,0 +1,11 @@
+{
+  "task": "shot",
+  "params": {
+    "source": "mds",
+    "shot": 23951,
+    "sensor": "MP018T",
+    "time_s": -0.65,
+    "order": 24,
+    "plasma_drive": false
+  }
+}

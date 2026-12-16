@@ -1,0 +1,11 @@
+{
+  "task": "free",
+  "mesh": {
+    "nx": 128,
+    "nz": 128
+  },
+  "params": {
+    "target_betap": 0.6,
+    "steps": 160
+  }
+}

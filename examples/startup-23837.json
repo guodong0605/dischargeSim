@@ -1,0 +1,31 @@
+{
+  "task": "inverse",
+  "mesh": {
+    "nx": 128,
+    "nz": 128,
+    "probe_n": 5,
+    "factor": 1,
+    "segment_m": 0.1
+  },
+  "params": {
+    "source": "mds",
+    "shot": 23837,
+    "time_s": 0.05,
+    "compensate": true,
+    "plasma_drive": false,
+    "order": 64,
+    "startup_fit": true,
+    "startup_modes": [
+      1,
+      2,
+      3
+    ],
+    "startup_prior_kA": 8,
+    "startup_background": "weight",
+    "startup_window_ms": [
+      -105,
+      -85
+    ],
+    "steps": 120
+  }
+}

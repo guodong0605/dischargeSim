@@ -1,0 +1,47 @@
+{
+  "task": "null",
+  "params": {
+    "center": [
+      0.75,
+      0
+    ],
+    "width_m": 0.5,
+    "height_m": 0.5,
+    "component": "Bz",
+    "symmetric": true,
+    "pairs": [
+      [
+        "PF1",
+        "PF2"
+      ],
+      [
+        "PF3",
+        "PF4"
+      ],
+      [
+        "PF5",
+        "PF6"
+      ],
+      [
+        "PF7",
+        "PF8"
+      ],
+      [
+        "PF9",
+        "PF10"
+      ]
+    ],
+    "enabled": [
+      "CS",
+      "PF1",
+      "PF2",
+      "PF5",
+      "PF6"
+    ],
+    "fixed_A": {
+      "CS": 30000
+    },
+    "min_A": 1000,
+    "max_A": 8000
+  }
+}

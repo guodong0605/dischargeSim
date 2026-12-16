@@ -1,0 +1,11 @@
+{
+  "task": "field",
+  "mesh": {},
+  "params": {
+    "shot": 23837,
+    "time_s": 0.448,
+    "average_s": 0,
+    "sources": ["raw", "database", "magfield"],
+    "use_measured": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "task": "mesh",
+  "params": {
+    "factor": 1,
+    "probe_n": 5,
+    "segment_m": 0.1,
+    "nx": 128,
+    "nz": 128,
+    "probe": "MP018T",
+    "coil": "PF1"
+  }
+}

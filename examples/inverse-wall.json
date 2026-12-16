@@ -1,0 +1,15 @@
+{
+  "task": "inverse",
+  "mesh": {},
+  "params": {
+    "source": "magfield",
+    "shot": 23837,
+    "time_s": 0.448,
+    "order": 64,
+    "plasma_drive": true,
+    "compensate": true,
+    "robust_scale": 4,
+    "smoothing": 250,
+    "steps": 120
+  }
+}

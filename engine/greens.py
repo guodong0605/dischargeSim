@@ -14,6 +14,7 @@ import hashlib
 import json
 import time
 from datetime import datetime, timezone
+from functools import lru_cache
 from uuid import uuid4
 
 import h5py
@@ -92,6 +93,43 @@ def circuit_receivers(groups):
     points = np.vstack(groups)
     starts = np.cumsum([0] + [len(g) for g in groups[:-1]])
     return points[:, :2], points[:, 2], starts
+
+
+@lru_cache(maxsize=1)
+def _proxy_responses(geometry_json):
+    """用代理标定时的剖分生成三组响应。各阶共用同一份内存缓存，不写入文件。"""
+    machine = json.loads(geometry_json)
+    kernel = Kernel()
+    coils = [filament(c) for c in machine["coils"]]
+    wall = [strip(cell) for cell in bands(machine["vessel"], 0.1)]
+    points, axes = receivers(machine, 5)
+
+    def diagnostic(groups):
+        return np.column_stack([project(kernel.rings(points, src), axes, 5) for src in groups])
+
+    # 先对每段的 24 根细丝按权重求和，再将每弧度磁通换算为整圈磁链。
+    centers, turns, starts = circuit_receivers(wall)
+    mutual = np.column_stack([
+        2 * np.pi * np.add.reduceat(kernel.rings(centers, src)[:, 2] * turns, starts)
+        for src in coils
+    ])
+    return diagnostic(coils), diagnostic(wall), mutual
+
+
+def complete_proxy(machine, model):
+    """将线圈、涡流与诊断的几何响应投影到代理模态。兼容已含矩阵的本地模型。"""
+    if all(key in model for key in ("direct", "toSensor", "fromCoil")):
+        return model
+    if model["geometry"] != fingerprint(machine):
+        raise ValueError("代理与装置几何不匹配，无法重建响应矩阵")
+    geometry = {k: machine[k] for k in ("coils", "probes", "loops", "vessel")}
+    direct, wall, mutual = _proxy_responses(json.dumps(geometry, sort_keys=True))
+    return {
+        **model,
+        "direct": direct,
+        "toSensor": wall @ np.asarray(model["toWall"]),
+        "fromCoil": np.asarray(model["fromFlux"]) @ mutual,
+    }
 
 
 def generate(machine, mesh, selected=None, progress=None):

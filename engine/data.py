@@ -10,7 +10,11 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def read(name):
-    return json.loads((ROOT / "config" / (name + ".json")).read_text(encoding="utf-8"))
+    path = ROOT / "config" / (name + ".json")
+    # 离线算例只需通用的采样与评分规则，实机地址留在个人的 local.json 中。
+    if name == "local" and not path.is_file():
+        path = path.with_name("local.example.json")
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def fingerprint(machine):

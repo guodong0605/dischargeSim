@@ -1,0 +1,849 @@
+{
+  "source": "26年第二轮通道统计_按系统分表.xlsx",
+  "sensors": {
+    "flux1": {
+      "database": "FLUX001_RES",
+      "database_unit": "Wb"
+    },
+    "flux2": {
+      "database": "FLUX002_RES",
+      "database_unit": "Wb"
+    },
+    "flux3": {
+      "database": "FLUX003_RES",
+      "database_unit": "Wb"
+    },
+    "flux4": {
+      "database": "FLUX004_RES",
+      "database_unit": "Wb"
+    },
+    "flux5": {
+      "database": "FLUX005_RES",
+      "database_unit": "Wb"
+    },
+    "flux6": {
+      "database": "FLUX006_RES",
+      "database_unit": "Wb"
+    },
+    "flux7": {
+      "database": "FLUX007_RES",
+      "database_unit": "Wb"
+    },
+    "flux8": {
+      "database": "FLUX008_RES",
+      "database_unit": "Wb"
+    },
+    "flux9": {
+      "database": "FLUX009_RES",
+      "database_unit": "Wb"
+    },
+    "flux10": {
+      "database": "FLUX010_RES",
+      "database_unit": "Wb"
+    },
+    "flux11": {
+      "database": "FLUX011_RES",
+      "database_unit": "Wb"
+    },
+    "flux12": {
+      "database": "FLUX012_RES",
+      "database_unit": "Wb"
+    },
+    "flux13": {
+      "database": "FLUX013_RES",
+      "database_unit": "Wb"
+    },
+    "flux14": {
+      "database": "FLUX014_RES",
+      "database_unit": "Wb"
+    },
+    "flux15": {
+      "database": "FLUX015_RES",
+      "database_unit": "Wb"
+    },
+    "flux16": {
+      "database": "FLUX016_RES",
+      "database_unit": "Wb"
+    },
+    "flux17": {
+      "database": "FLUX017_RES",
+      "database_unit": "Wb"
+    },
+    "flux18": {
+      "database": "FLUX018_RES",
+      "database_unit": "Wb"
+    },
+    "flux19": {
+      "database": "FLUX019_RES",
+      "database_unit": "Wb"
+    },
+    "flux20": {
+      "database": "FLUX020_RES",
+      "database_unit": "Wb"
+    },
+    "flux21": {
+      "database": "FLUX021_RES",
+      "database_unit": "Wb"
+    },
+    "flux22": {
+      "database": "FLUX022_RES",
+      "database_unit": "Wb"
+    },
+    "flux23": {
+      "database": "FLUX023_RES",
+      "database_unit": "Wb"
+    },
+    "flux24": {
+      "database": "FLUX024_RES",
+      "database_unit": "Wb"
+    },
+    "flux25": {
+      "database": "FLUX025_RES",
+      "database_unit": "Wb"
+    },
+    "flux26": {
+      "database": "FLUX026_RES",
+      "database_unit": "Wb"
+    },
+    "flux27": {
+      "database": "FLUX027_RES",
+      "database_unit": "Wb"
+    },
+    "flux28": {
+      "database": "FLUX028_RES",
+      "database_unit": "Wb"
+    },
+    "flux29": {
+      "database": "FLUX029_RES",
+      "database_unit": "Wb"
+    },
+    "flux30": {
+      "database": "FLUX030_RES",
+      "database_unit": "Wb"
+    },
+    "flux31": {
+      "database": "FLUX031_RES",
+      "database_unit": "Wb"
+    },
+    "flux32": {
+      "database": "FLUX032_RES",
+      "database_unit": "Wb"
+    },
+    "flux33": {
+      "database": "FLUX033_RES",
+      "database_unit": "Wb"
+    },
+    "flux34": {
+      "database": "FLUX034_RES",
+      "database_unit": "Wb"
+    },
+    "flux35": {
+      "database": "FLUX035_RES",
+      "database_unit": "Wb"
+    },
+    "flux36": {
+      "database": "FLUX036_RES",
+      "database_unit": "Wb"
+    },
+    "flux37": {
+      "database": "FLUX037_RES",
+      "database_unit": "Wb"
+    },
+    "flux38": {
+      "database": "FLUX038_RES",
+      "database_unit": "Wb"
+    },
+    "flux39": {
+      "database": "FLUX039_RES",
+      "database_unit": "Wb"
+    },
+    "flux40": {
+      "database": "FLUX040_RES",
+      "database_unit": "Wb"
+    },
+    "flux41": {
+      "database": "FLUX041_RES",
+      "database_unit": "Wb"
+    },
+    "flux42": {
+      "database": "FLUX042_RES",
+      "database_unit": "Wb"
+    },
+    "flux43": {
+      "database": "FLUX043_RES",
+      "database_unit": "Wb"
+    },
+    "flux44": {
+      "database": "FLUX044_RES",
+      "database_unit": "Wb"
+    },
+    "flux45": {
+      "database": "FLUX045_RES",
+      "database_unit": "Wb"
+    },
+    "flux46": {
+      "database": "FLUX046_RES",
+      "database_unit": "Wb"
+    },
+    "flux47": {
+      "database": "FLUX047_RES",
+      "database_unit": "Wb"
+    },
+    "MP085N": {
+      "database": "BN001_RES",
+      "database_unit": "T"
+    },
+    "MP086N": {
+      "database": "BN002_RES",
+      "database_unit": "T"
+    },
+    "MP087N": {
+      "database": "BN003_RES",
+      "database_unit": "T"
+    },
+    "MP088N": {
+      "database": "BN004_RES",
+      "database_unit": "T"
+    },
+    "MP089N": {
+      "database": "BN005_RES",
+      "database_unit": "T"
+    },
+    "MP090N": {
+      "database": "BN006_RES",
+      "database_unit": "T"
+    },
+    "MP091N": {
+      "database": "BN007_RES",
+      "database_unit": "T"
+    },
+    "MP092N": {
+      "database": "BN008_RES",
+      "database_unit": "T"
+    },
+    "MP093N": {
+      "database": "BN009_RES",
+      "database_unit": "T"
+    },
+    "MP094N": {
+      "database": "BN010_RES",
+      "database_unit": "T"
+    },
+    "MP095N": {
+      "database": "BN011_RES",
+      "database_unit": "T"
+    },
+    "MP096N": {
+      "database": "BN012_RES",
+      "database_unit": "T"
+    },
+    "MP001N": {
+      "database": "BN013_RES",
+      "database_unit": "T"
+    },
+    "MP002N": {
+      "database": "BN014_RES",
+      "database_unit": "T"
+    },
+    "MP003N": {
+      "database": "BN015_RES",
+      "database_unit": "T"
+    },
+    "MP004N": {
+      "database": "BN016_RES",
+      "database_unit": "T"
+    },
+    "MP005N": {
+      "database": "BN017_RES",
+      "database_unit": "T"
+    },
+    "MP006N": {
+      "database": "BN018_RES",
+      "database_unit": "T"
+    },
+    "MP007N": {
+      "database": "BN019_RES",
+      "database_unit": "T"
+    },
+    "MP008N": {
+      "database": "BN020_RES",
+      "database_unit": "T"
+    },
+    "MP009N": {
+      "database": "BN021_RES",
+      "database_unit": "T"
+    },
+    "MP010N": {
+      "database": "BN022_RES",
+      "database_unit": "T"
+    },
+    "MP011N": {
+      "database": "BN023_RES",
+      "database_unit": "T"
+    },
+    "MP012N": {
+      "database": "BN024_RES",
+      "database_unit": "T"
+    },
+    "MP013N": {
+      "database": "BN025_RES",
+      "database_unit": "T"
+    },
+    "MP014N": {
+      "database": "BN026_RES",
+      "database_unit": "T"
+    },
+    "MP015N": {
+      "database": "BN027_RES",
+      "database_unit": "T"
+    },
+    "MP016N": {
+      "database": "BN028_RES",
+      "database_unit": "T"
+    },
+    "MP017N": {
+      "database": "BN029_RES",
+      "database_unit": "T"
+    },
+    "MP018N": {
+      "database": "BN030_RES",
+      "database_unit": "T"
+    },
+    "MP019N": {
+      "database": "BN031_RES",
+      "database_unit": "T"
+    },
+    "MP020N": {
+      "database": "BN032_RES",
+      "database_unit": "T"
+    },
+    "MP021N": {
+      "database": "BN033_RES",
+      "database_unit": "T"
+    },
+    "MP022N": {
+      "database": "BN034_RES",
+      "database_unit": "T"
+    },
+    "MP023N": {
+      "database": "BN035_RES",
+      "database_unit": "T"
+    },
+    "MP024N": {
+      "database": "BN036_RES",
+      "database_unit": "T"
+    },
+    "MP025N": {
+      "database": "BN037_RES",
+      "database_unit": "T"
+    },
+    "MP026N": {
+      "database": "BN038_RES",
+      "database_unit": "T"
+    },
+    "MP027N": {
+      "database": "BN039_RES",
+      "database_unit": "T"
+    },
+    "MP028N": {
+      "database": "BN040_RES",
+      "database_unit": "T"
+    },
+    "MP029N": {
+      "database": "BN041_RES",
+      "database_unit": "T"
+    },
+    "MP030N": {
+      "database": "BN042_RES",
+      "database_unit": "T"
+    },
+    "MP031N": {
+      "database": "BN043_RES",
+      "database_unit": "T"
+    },
+    "MP032N": {
+      "database": "BN044_RES",
+      "database_unit": "T"
+    },
+    "MP033N": {
+      "database": "BN045_RES",
+      "database_unit": "T"
+    },
+    "MP034N": {
+      "database": "BN046_RES",
+      "database_unit": "T"
+    },
+    "MP035N": {
+      "database": "BN047_RES",
+      "database_unit": "T"
+    },
+    "MP036N": {
+      "database": "BN048_RES",
+      "database_unit": "T"
+    },
+    "DMP001N": {
+      "database": "BN049_RES",
+      "database_unit": "T"
+    },
+    "DMP002N": {
+      "database": "BN050_RES",
+      "database_unit": "T"
+    },
+    "DMP003N": {
+      "database": "BN051_RES",
+      "database_unit": "T"
+    },
+    "DMP004N": {
+      "database": "BN052_RES",
+      "database_unit": "T"
+    },
+    "DMP005N": {
+      "database": "BN053_RES",
+      "database_unit": "T"
+    },
+    "DMP006N": {
+      "database": "BN054_RES",
+      "database_unit": "T"
+    },
+    "DMP007N": {
+      "database": "BN055_RES",
+      "database_unit": "T"
+    },
+    "DMP008N": {
+      "database": "BN056_RES",
+      "database_unit": "T"
+    },
+    "DMP009N": {
+      "database": "BN057_RES",
+      "database_unit": "T"
+    },
+    "DMP010N": {
+      "database": "BN058_RES",
+      "database_unit": "T"
+    },
+    "DMP011N": {
+      "database": "BN059_RES",
+      "database_unit": "T"
+    },
+    "DMP012N": {
+      "database": "BN060_RES",
+      "database_unit": "T"
+    },
+    "DMP013N": {
+      "database": "BN061_RES",
+      "database_unit": "T"
+    },
+    "DMP014N": {
+      "database": "BN062_RES",
+      "database_unit": "T"
+    },
+    "DMP015N": {
+      "database": "BN063_RES",
+      "database_unit": "T"
+    },
+    "DMP016N": {
+      "database": "BN064_RES",
+      "database_unit": "T"
+    },
+    "DMP017N": {
+      "database": "BN065_RES",
+      "database_unit": "T"
+    },
+    "DMP018N": {
+      "database": "BN066_RES",
+      "database_unit": "T"
+    },
+    "DMP019N": {
+      "database": "BN067_RES",
+      "database_unit": "T"
+    },
+    "DMP020N": {
+      "database": "BN068_RES",
+      "database_unit": "T"
+    },
+    "DMP021N": {
+      "database": "BN069_RES",
+      "database_unit": "T"
+    },
+    "DMP022N": {
+      "database": "BN070_RES",
+      "database_unit": "T"
+    },
+    "DMP023N": {
+      "database": "BN071_RES",
+      "database_unit": "T"
+    },
+    "DMP024N": {
+      "database": "BN072_RES",
+      "database_unit": "T"
+    },
+    "DMP025N": {
+      "database": "BN073_RES",
+      "database_unit": "T"
+    },
+    "DMP026N": {
+      "database": "BN074_RES",
+      "database_unit": "T"
+    },
+    "DMP027N": {
+      "database": "BN075_RES",
+      "database_unit": "T"
+    },
+    "DMP028N": {
+      "database": "BN076_RES",
+      "database_unit": "T"
+    },
+    "DMP029N": {
+      "database": "BN077_RES",
+      "database_unit": "T"
+    },
+    "DMP030N": {
+      "database": "BN078_RES",
+      "database_unit": "T"
+    },
+    "DMP031N": {
+      "database": "BN079_RES",
+      "database_unit": "T"
+    },
+    "DMP032N": {
+      "database": "BN080_RES",
+      "database_unit": "T"
+    },
+    "MP001T": {
+      "database": "BT001_RES",
+      "database_unit": "T"
+    },
+    "MP002T": {
+      "database": "BT002_RES",
+      "database_unit": "T"
+    },
+    "MP003T": {
+      "database": "BT003_RES",
+      "database_unit": "T"
+    },
+    "MP004T": {
+      "database": "BT004_RES",
+      "database_unit": "T"
+    },
+    "MP005T": {
+      "database": "BT005_RES",
+      "database_unit": "T"
+    },
+    "MP006T": {
+      "database": "BT006_RES",
+      "database_unit": "T"
+    },
+    "MP007T": {
+      "database": "BT007_RES",
+      "database_unit": "T"
+    },
+    "MP008T": {
+      "database": "BT008_RES",
+      "database_unit": "T"
+    },
+    "MP009T": {
+      "database": "BT009_RES",
+      "database_unit": "T"
+    },
+    "MP010T": {
+      "database": "BT010_RES",
+      "database_unit": "T"
+    },
+    "MP011T": {
+      "database": "BT011_RES",
+      "database_unit": "T"
+    },
+    "MP012T": {
+      "database": "BT012_RES",
+      "database_unit": "T"
+    },
+    "MP013T": {
+      "database": "BT013_RES",
+      "database_unit": "T"
+    },
+    "MP014T": {
+      "database": "BT014_RES",
+      "database_unit": "T"
+    },
+    "MP015T": {
+      "database": "BT015_RES",
+      "database_unit": "T"
+    },
+    "MP016T": {
+      "database": "BT016_RES",
+      "database_unit": "T"
+    },
+    "MP017T": {
+      "database": "BT017_RES",
+      "database_unit": "T"
+    },
+    "MP018T": {
+      "database": "BT018_RES",
+      "database_unit": "T"
+    },
+    "MP019T": {
+      "database": "BT019_RES",
+      "database_unit": "T"
+    },
+    "MP020T": {
+      "database": "BT020_RES",
+      "database_unit": "T"
+    },
+    "MP021T": {
+      "database": "BT021_RES",
+      "database_unit": "T"
+    },
+    "MP022T": {
+      "database": "BT022_RES",
+      "database_unit": "T"
+    },
+    "MP023T": {
+      "database": "BT023_RES",
+      "database_unit": "T"
+    },
+    "MP024T": {
+      "database": "BT024_RES",
+      "database_unit": "T"
+    },
+    "MP025T": {
+      "database": "BT025_RES",
+      "database_unit": "T"
+    },
+    "MP026T": {
+      "database": "BT026_RES",
+      "database_unit": "T"
+    },
+    "MP027T": {
+      "database": "BT027_RES",
+      "database_unit": "T"
+    },
+    "MP028T": {
+      "database": "BT028_RES",
+      "database_unit": "T"
+    },
+    "MP029T": {
+      "database": "BT029_RES",
+      "database_unit": "T"
+    },
+    "MP030T": {
+      "database": "BT030_RES",
+      "database_unit": "T"
+    },
+    "MP031T": {
+      "database": "BT031_RES",
+      "database_unit": "T"
+    },
+    "MP032T": {
+      "database": "BT032_RES",
+      "database_unit": "T"
+    },
+    "MP033T": {
+      "database": "BT033_RES",
+      "database_unit": "T"
+    },
+    "MP034T": {
+      "database": "BT034_RES",
+      "database_unit": "T"
+    },
+    "MP035T": {
+      "database": "BT035_RES",
+      "database_unit": "T"
+    },
+    "MP036T": {
+      "database": "BT036_RES",
+      "database_unit": "T"
+    },
+    "MP037T": {
+      "database": "BT037_RES",
+      "database_unit": "T"
+    },
+    "MP038T": {
+      "database": "BT038_RES",
+      "database_unit": "T"
+    },
+    "MP039T": {
+      "database": "BT039_RES",
+      "database_unit": "T"
+    },
+    "MP040T": {
+      "database": "BT040_RES",
+      "database_unit": "T"
+    },
+    "MP041T": {
+      "database": "BT041_RES",
+      "database_unit": "T"
+    },
+    "MP042T": {
+      "database": "BT042_RES",
+      "database_unit": "T"
+    },
+    "MP043T": {
+      "database": "BT043_RES",
+      "database_unit": "T"
+    },
+    "MP044T": {
+      "database": "BT044_RES",
+      "database_unit": "T"
+    },
+    "MP045T": {
+      "database": "BT045_RES",
+      "database_unit": "T"
+    },
+    "MP046T": {
+      "database": "BT046_RES",
+      "database_unit": "T"
+    },
+    "MP047T": {
+      "database": "BT047_RES",
+      "database_unit": "T"
+    },
+    "MP048T": {
+      "database": "BT048_RES",
+      "database_unit": "T"
+    },
+    "MP049T": {
+      "database": "BT049_RES",
+      "database_unit": "T"
+    },
+    "MP050T": {
+      "database": "BT050_RES",
+      "database_unit": "T"
+    },
+    "MP051T": {
+      "database": "BT051_RES",
+      "database_unit": "T"
+    },
+    "MP052T": {
+      "database": "BT052_RES",
+      "database_unit": "T"
+    },
+    "DMP001T": {
+      "database": "BT053_RES",
+      "database_unit": "T"
+    },
+    "DMP002T": {
+      "database": "BT054_RES",
+      "database_unit": "T"
+    },
+    "DMP003T": {
+      "database": "BT055_RES",
+      "database_unit": "T"
+    },
+    "DMP004T": {
+      "database": "BT056_RES",
+      "database_unit": "T"
+    },
+    "DMP005T": {
+      "database": "BT057_RES",
+      "database_unit": "T"
+    },
+    "DMP006T": {
+      "database": "BT058_RES",
+      "database_unit": "T"
+    },
+    "DMP007T": {
+      "database": "BT059_RES",
+      "database_unit": "T"
+    },
+    "DMP008T": {
+      "database": "BT060_RES",
+      "database_unit": "T"
+    },
+    "DMP009T": {
+      "database": "BT061_RES",
+      "database_unit": "T"
+    },
+    "DMP010T": {
+      "database": "BT062_RES",
+      "database_unit": "T"
+    },
+    "DMP011T": {
+      "database": "BT063_RES",
+      "database_unit": "T"
+    },
+    "DMP012T": {
+      "database": "BT064_RES",
+      "database_unit": "T"
+    },
+    "DMP013T": {
+      "database": "BT065_RES",
+      "database_unit": "T"
+    },
+    "DMP014T": {
+      "database": "BT066_RES",
+      "database_unit": "T"
+    },
+    "DMP015T": {
+      "database": "BT067_RES",
+      "database_unit": "T"
+    },
+    "DMP016T": {
+      "database": "BT068_RES",
+      "database_unit": "T"
+    },
+    "DMP017T": {
+      "database": "BT069_RES",
+      "database_unit": "T"
+    },
+    "DMP018T": {
+      "database": "BT070_RES",
+      "database_unit": "T"
+    },
+    "DMP019T": {
+      "database": "BT071_RES",
+      "database_unit": "T"
+    },
+    "DMP020T": {
+      "database": "BT072_RES",
+      "database_unit": "T"
+    },
+    "DMP021T": {
+      "database": "BT073_RES",
+      "database_unit": "T"
+    },
+    "DMP022T": {
+      "database": "BT074_RES",
+      "database_unit": "T"
+    },
+    "DMP023T": {
+      "database": "BT075_RES",
+      "database_unit": "T"
+    },
+    "DMP024T": {
+      "database": "BT076_RES",
+      "database_unit": "T"
+    },
+    "DMP025T": {
+      "database": "BT077_RES",
+      "database_unit": "T"
+    },
+    "DMP026T": {
+      "database": "BT078_RES",
+      "database_unit": "T"
+    },
+    "DMP027T": {
+      "database": "BT079_RES",
+      "database_unit": "T"
+    },
+    "DMP028T": {
+      "database": "BT080_RES",
+      "database_unit": "T"
+    },
+    "DMP029T": {
+      "database": "BT081_RES",
+      "database_unit": "T"
+    },
+    "DMP030T": {
+      "database": "BT082_RES",
+      "database_unit": "T"
+    },
+    "DMP031T": {
+      "database": "BT083_RES",
+      "database_unit": "T"
+    },
+    "DMP032T": {
+      "database": "BT084_RES",
+      "database_unit": "T"
+    }
+  }
+}
